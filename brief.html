@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>陳美心老師（Ms Annie Chan）品牌知名度與招生增長建議簡報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-ivory: #FDFBF7;
+      --bg-parchment: #F5EFE6;
+      --bg-surface: #FFFFFF;
+      --ink-navy: #14243A;
+      --ink-navy-deep: #0E1A2B;
+      --ink-body: #344050;
+      --ink-muted: #667080;
+      --brass: #B08949;
+      --brass-soft: rgba(176, 137, 73, 0.14);
+      --brass-light: #D6B77E;
+      --hairline: rgba(20, 36, 58, 0.09);
+      --bezel-bg: rgba(20, 36, 58, 0.035);
+      --ambient-shadow: 0 20px 50px -16px rgba(20, 36, 58, 0.08), 0 4px 16px -6px rgba(20, 36, 58, 0.04);
+      --ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
+      --font-serif: "Noto Serif TC", "Cormorant Garamond", Georgia, serif;
+      --font-latin-serif: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      background-color: var(--bg-ivory);
+      color: var(--ink-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-ivory);
+      line-height: 1.78;
+      padding-bottom: 84px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Floating Top Bar (Screen Only) */
+    .top-bar-wrap {
+      position: sticky;
+      top: 16px;
+      z-index: 30;
+      display: flex;
+      justify-content: center;
+      padding: 16px 16px 0;
+      pointer-events: none;
+    }
+
+    .top-bar {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      width: 100%;
+      max-width: 964px;
+      padding: 8px 10px 8px 22px;
+      border-radius: 999px;
+      background: rgba(253, 251, 247, 0.86);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 14px 36px -12px rgba(20, 36, 58, 0.14), inset 0 0 0 1px rgba(20, 36, 58, 0.09);
+    }
+
+    .top-bar-brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      white-space: nowrap;
+    }
+
+    .top-bar-zh {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink-navy);
+    }
+
+    .top-bar-tag {
+      font-size: 0.8rem;
+      color: var(--brass);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+    }
+
+    .btn-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 7px 7px 18px;
+      border-radius: 999px;
+      background: var(--ink-navy);
+      color: #FDFBF7;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: transform 0.45s var(--ease-fluid), background-color 0.45s var(--ease-fluid);
+    }
+
+    .btn-switch:hover {
+      background: var(--ink-navy-deep);
+      transform: translateY(-1px);
+    }
+
+    .btn-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(214, 183, 126, 0.22);
+      color: var(--brass-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Double-Bezel Cards */
+    .bezel-outer {
+      background: var(--bezel-bg);
+      padding: 6px;
+      border-radius: 26px;
+      box-shadow: inset 0 0 0 1px var(--hairline);
+    }
+
+    .bezel-inner {
+      background: var(--bg-surface);
+      border-radius: 20px;
+      box-shadow: var(--ambient-shadow);
+      overflow: hidden;
+    }
+
+    /* Cover Header Card */
+    .brief-hero {
+      margin-top: 28px;
+      margin-bottom: 36px;
+    }
+
+    .brief-hero-inner {
+      background: linear-gradient(150deg, #172A44 0%, #0E1B2D 100%);
+      color: #F7F3EC;
+      padding: 46px 48px 42px;
+      border-radius: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brief-hero-inner::before {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(214, 183, 126, 0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--brass-soft);
+      color: #8A672E;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow-dark {
+      background: rgba(214, 183, 126, 0.18);
+      color: var(--brass-light);
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brass);
+    }
+
+    .brief-hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      line-height: 1.3;
+      color: #FDFBF7;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .brief-hero .subtitle {
+      font-size: 1rem;
+      color: rgba(247, 243, 236, 0.8);
+      max-width: 700px;
+      line-height: 1.8;
+      margin-bottom: 26px;
+    }
+
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .meta-item label {
+      display: block;
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      color: var(--brass-light);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .meta-item span {
+      font-size: 0.9rem;
+      color: #FDFBF7;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .section-head {
+      margin-bottom: 20px;
+    }
+
+    .section-num {
+      font-family: var(--font-latin-serif);
+      font-size: 0.95rem;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--brass);
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.38rem, 2.4vw, 1.72rem);
+      color: var(--ink-navy);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .section-head p {
+      margin-top: 8px;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    /* 4 Pillars Grid */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .pillar-card {
+      padding: 24px 26px;
+      height: 100%;
+    }
+
+    .pillar-tag {
+      font-family: var(--font-latin-serif);
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--brass);
+      font-weight: 600;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--ink-navy);
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--ink-body);
+      line-height: 1.75;
+    }
+
+    /* Audit Table */
+    .audit-table-wrap {
+      overflow-x: auto;
+    }
+
+    table.audit-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.89rem;
+    }
+
+    table.audit-table thead th {
+      background: var(--bg-parchment);
+      color: var(--ink-navy);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      padding: 15px 18px;
+      border-bottom: 1px solid var(--hairline);
+      white-space: nowrap;
+    }
+
+    table.audit-table tbody td {
+      padding: 16px 18px;
+      vertical-align: top;
+      border-bottom: 1px solid var(--hairline);
+      line-height: 1.7;
+    }
+
+    table.audit-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .dim-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--ink-navy);
+      min-width: 130px;
+    }
+
+    .fix-highlight {
+      color: var(--ink-navy);
+      font-weight: 500;
+    }
+
+    /* Tip Callout */
+    .tip-callout {
+      background: var(--bg-parchment);
+      border-left: 3.5px solid var(--brass);
+      padding: 18px 22px;
+      border-radius: 0 16px 16px 0;
+      margin-bottom: 22px;
+      font-size: 0.93rem;
+      color: var(--ink-navy);
+    }
+
+    .tip-callout strong {
+      color: #8A672E;
+    }
+
+    /* Roadmap Stages */
+    .stages-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .stage-card {
+      padding: 26px 30px;
+    }
+
+    .stage-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .stage-pill {
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--ink-navy);
+      color: var(--brass-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+    }
+
+    .stage-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--ink-navy);
+    }
+
+    .stage-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.91rem;
+    }
+
+    .stage-list li {
+      position: relative;
+      padding-left: 16px;
+      line-height: 1.75;
+    }
+
+    .stage-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brass);
+    }
+
+    .stage-list strong {
+      color: var(--ink-navy);
+    }
+
+    /* Meeting Focus Box */
+    .focus-card {
+      padding: 30px 34px;
+      background: linear-gradient(155deg, #FFFFFF 0%, #FAF6EE 100%);
+    }
+
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    .focus-item {
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: #FFFFFF;
+      box-shadow: inset 0 0 0 1px var(--hairline);
+    }
+
+    .focus-num {
+      font-family: var(--font-latin-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--brass);
+      line-height: 1;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .focus-item h4 {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--ink-navy);
+      margin-bottom: 6px;
+    }
+
+    .focus-item p {
+      font-size: 0.87rem;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    /* Bottom Web CTA Banner (Hidden in Print) */
+    .web-demo-cta {
+      margin-top: 32px;
+      padding: 28px 34px;
+      border-radius: 22px;
+      background: var(--ink-navy);
+      color: #FDFBF7;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .web-demo-cta h3 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      margin-bottom: 4px;
+      color: #FDFBF7;
+    }
+
+    .web-demo-cta p {
+      font-size: 0.9rem;
+      color: rgba(247, 243, 236, 0.78);
+    }
+
+    .btn-brass {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 8px 8px 22px;
+      border-radius: 999px;
+      background: var(--brass);
+      color: #FFFFFF;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: transform 0.4s var(--ease-fluid);
+    }
+
+    .btn-brass:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-brass .btn-circle {
+      background: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+
+    .brief-footer {
+      margin-top: 34px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    /* Responsive Tablet / Mobile */
+    @media (max-width: 768px) {
+      .container { padding: 0 16px; }
+      .brief-hero-inner { padding: 30px 22px; }
+      .meta-strip, .pillars-grid, .focus-grid { grid-template-columns: 1fr; }
+      .stage-card, .focus-card { padding: 22px 20px; }
+      .top-bar-tag { display: none; }
+    }
+
+    /* ===================== PRINT / A4 PDF STYLING ===================== */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 13mm;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      html {
+        font-size: 13px;
+        background: #FFFFFF;
+      }
+
+      body {
+        background: #FFFFFF;
+        padding-bottom: 0;
+        line-height: 1.6;
+      }
+
+      .top-bar-wrap, .web-demo-cta {
+        display: none !important;
+      }
+
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .brief-hero {
+        margin-top: 0;
+        margin-bottom: 18px;
+      }
+
+      .brief-hero-inner {
+        padding: 24px 28px 22px;
+        border-radius: 14px;
+      }
+
+      .brief-hero h1 {
+        font-size: 1.65rem;
+        margin-bottom: 8px;
+      }
+
+      .brief-hero .subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 14px;
+      }
+
+      .meta-strip {
+        padding-top: 12px;
+        gap: 10px;
+      }
+
+      .bezel-outer {
+        padding: 3px;
+        border-radius: 14px;
+        box-shadow: none;
+        border: 1px solid rgba(20, 36, 58, 0.12);
+        background: #FAF8F4;
+      }
+
+      .bezel-inner {
+        border-radius: 11px;
+        box-shadow: none;
+      }
+
+      .section {
+        margin-bottom: 18px;
+      }
+
+      .section-head {
+        margin-bottom: 10px;
+        break-after: avoid;
+      }
+
+      .section-head h2 {
+        font-size: 1.25rem;
+      }
+
+      .pillars-grid {
+        gap: 10px;
+      }
+
+      .pillar-card {
+        padding: 13px 15px;
+      }
+
+      .pillar-card p {
+        font-size: 0.85rem;
+        line-height: 1.58;
+      }
+
+      .bezel-outer, .stage-card, .focus-item, tr {
+        break-inside: avoid;
+      }
+
+      table.audit-table {
+        font-size: 0.82rem;
+      }
+
+      table.audit-table thead th,
+      table.audit-table tbody td {
+        padding: 9px 11px;
+        line-height: 1.55;
+      }
+
+      .tip-callout {
+        padding: 11px 15px;
+        margin-bottom: 12px;
+        font-size: 0.86rem;
+      }
+
+      .stages-stack {
+        gap: 10px;
+      }
+
+      .stage-card {
+        padding: 14px 18px;
+      }
+
+      .stage-header {
+        margin-bottom: 8px;
+      }
+
+      .stage-list {
+        gap: 6px;
+        font-size: 0.85rem;
+      }
+
+      .stage-list li {
+        line-height: 1.58;
+      }
+
+      .stage-list li::before {
+        top: 8px;
+      }
+
+      .focus-card {
+        padding: 16px 20px;
+      }
+
+      .focus-grid {
+        gap: 12px;
+        margin-top: 10px;
+      }
+
+      .focus-item {
+        padding: 12px 14px;
+      }
+
+      .focus-item p {
+        font-size: 0.83rem;
+        line-height: 1.55;
+      }
+
+      .brief-footer {
+        margin-top: 14px;
+        font-size: 0.78rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Switch Bar (Tablet/Web Only) -->
+  <div class="top-bar-wrap">
+    <div class="top-bar">
+      <div class="top-bar-brand">
+        <span class="top-bar-zh">陳美心老師 · 品牌增長簡報</span>
+        <span class="top-bar-tag">Executive Brief</span>
+      </div>
+      <a href="./" class="btn-switch">
+        切換瀏覽示範官網
+        <span class="btn-circle" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- COVER HEADER -->
+    <header class="brief-hero">
+      <div class="bezel-outer">
+        <div class="brief-hero-inner">
+          <div class="eyebrow eyebrow-dark">
+            <span class="eyebrow-dot"></span>
+            品牌現況體檢 × 90 天知名度與招生增長建議
+          </div>
+          <h1>陳美心老師（Ms Annie Chan）<br />品牌知名度與招生增長建議簡報</h1>
+          <p class="subtitle">
+            針對 35 年資深英語培訓師、拔萃朗誦冠軍導師及暢銷書作者之現有線上門面、口碑搜尋及招生路徑進行實測檢視，梳理出一套保留教育初心、同時放大品牌影響力的輕量增長藍圖。
+          </p>
+          <div class="meta-strip">
+            <div class="meta-item">
+              <label>簡報對象</label>
+              <span>陳美心老師（Ms Annie Chan）</span>
+            </div>
+            <div class="meta-item">
+              <label>核心品牌定位建議</label>
+              <span>35 年拔萃朗誦冠軍導師 × 暢銷書作者</span>
+            </div>
+            <div class="meta-item">
+              <label>參考官網與示範預覽</label>
+              <span>anniechanenglish.com（附全新示範頁）</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 1: CORE ASSETS -->
+    <section class="section">
+      <div class="section-head">
+        <span class="section-num">Section 01 / Brand Assets</span>
+        <h2>核心優勢盤點：為何陳老師極具「名師破圈」潛力？</h2>
+        <p>對比坊間一般英語導師，陳老師已累積了香港家長最看重、且極難被複製的 4 大稀缺信任資產：</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="bezel-outer">
+          <div class="bezel-inner pillar-card">
+            <span class="pillar-tag">01 · Proven Track Record</span>
+            <h3>名校實績與評判視角</h3>
+            <p>逾 35 年英語教學與培訓經驗（2000 年於大圍創辦訓練中心，高峰期逾 500 名學生），曾培訓拔萃學生勇奪香港校際朗誦節冠軍，並多次擔任朗誦及博學盃評判——極具家長信任度。</p>
+          </div>
+        </div>
+
+        <div class="bezel-outer">
+          <div class="bezel-inner pillar-card">
+            <span class="pillar-tag">02 · Media &amp; Authorship</span>
+            <h3>官媒與實體暢銷書權威</h3>
+            <p>曾任香港電台第五台《英語齊打拼》《英語曲中情》主講及策劃，著有《快快樂樂學英語拼音》與《教孩子說一口流利英語》兩本暢銷書，加上港大法律及成人教育背景，公信力深厚。</p>
+          </div>
+        </div>
+
+        <div class="bezel-outer">
+          <div class="bezel-inner pillar-card">
+            <span class="pillar-tag">03 · Authentic Life Story</span>
+            <h3>極具溫度的真實生命力 IP</h3>
+            <p>面對身體挑戰仍堅持深耕教育三十餘載，榮獲《香港傑出時代母親大獎》《自強不息大獎》，並參與紀錄片《六足同行》巡展。這份真實而鼓舞人心的生命榜樣，是 AI 時代最難模仿的感染力。</p>
+          </div>
+        </div>
+
+        <div class="bezel-outer">
+          <div class="bezel-inner pillar-card">
+            <span class="pillar-tag">04 · Voice &amp; Storytelling</span>
+            <h3>天然播音與內容輸出底子</h3>
+            <p>具豐富電台主持及 Podcast《英語知音人》經驗，聲音親切自然、善於以故事帶出教學重點，延伸至現代短視頻及語音內容的門檻遠低於一般老師。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: DIAGNOSTIC AUDIT -->
+    <section class="section">
+      <div class="section-head">
+        <span class="section-num">Section 02 / Current Audit</span>
+        <h2>現況快速體檢：目前最容易流失新家長的 4 個關鍵位</h2>
+        <p>實測檢視現有官網、現行招生海報及公開搜尋表現後，發現陳老師教學實力頂尖，但線上「承接窗口」尚未同步升級：</p>
+      </div>
+
+      <div class="bezel-outer">
+        <div class="bezel-inner audit-table-wrap">
+          <table class="audit-table">
+            <thead>
+              <tr>
+                <th>檢視維度</th>
+                <th>現況觀察</th>
+                <th>對潛在家長的影響</th>
+                <th>優先優化方向</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dim-title">1. 官網轉化與完整度</td>
+                <td>目前偏向「個人履歷展示」，首屏按鈕導向自傳，未設 1 對 1 WhatsApp 按鈕；「聯絡我們」「學員分享」「出版」「專欄文章」「電台節目」五個子頁目前空白，且頁尾 Facebook 及部分專訪連結未能正確跳轉。</td>
+                <td>新家長透過搜尋或親友介紹點進網站後，難以找到即時查詢方式，見到空白頁面亦容易誤以為課程暫停。</td>
+                <td class="fix-highlight">精簡為高轉化單頁招生入口：清理空白頁與失效連結，首屏直出核心課程、4 大背書與一鍵 WhatsApp 查詢。</td>
+              </tr>
+              <tr>
+                <td class="dim-title">2. 課程資訊與時效感</td>
+                <td>「課程」頁以舊版靜態海報呈現（手機無法點擊電話或掃描同頁二維碼），並保留 2022 年「抗疫價 HK$150/堂」及舊講座日期，部分海報文字有裁切或線上／太子地點資訊不一致。</td>
+                <td>靜態圖無法被 Google 搜尋收錄，過時日期易令家長疑惑開班現況；亦未能清晰呈現 35 年名師與評判的深厚價值。</td>
+                <td class="fix-highlight">以清晰文字與溫潤典雅排版重整現行班別，保留陳老師的親和初心，同時讓家長一眼看懂課程含金量。</td>
+              </tr>
+              <tr>
+                <td class="dim-title">3. 品牌名與搜尋識別</td>
+                <td>官網使用「Annie Chan 宥宸老師」，書本與海報則用「陳美心老師／Ms Annie Chan」；於社交平台搜尋「陳美心」時結果多被海外同名藝人覆蓋，且暫缺持續更新的短視頻陣地。</td>
+                <td>舊生口碑與媒體曝光未能集中到同一搜尋入口，新世代家長在 IG、YouTube 或小紅書較難主動發現陳老師。</td>
+                <td class="fix-highlight">全網統一單一品牌名稱與簡介標籤，逐步累積「香港兒童英語拼音／校際朗誦評判」等核心關鍵字曝光。</td>
+              </tr>
+              <tr>
+                <td class="dim-title">4. 招生鉤子與承接</td>
+                <td>家長瀏覽後缺乏零壓力的「第一步體驗」（如簡短發音評估或免費家長筆記），只能直接查詢報讀，初次接觸門檻偏高。</td>
+                <td>不少有興趣但仍在觀望的家長看完便離開，未能留下聯絡方式作後續跟進。</td>
+                <td class="fix-highlight">設計極輕量的「免費 1 分鐘語音發音評估」，先建立信任、沉澱名單，再自然引導報讀合適班別。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 90-DAY ROADMAP -->
+    <section class="section">
+      <div class="section-head">
+        <span class="section-num">Section 03 / 90-Day Growth Roadmap</span>
+        <h2>90 天增長藍圖：「提知名度 × 增客量」三步實戰路徑</h2>
+      </div>
+
+      <div class="tip-callout">
+        <strong>核心策略原則：</strong>無須從零重新創作大量教材，而是將陳老師<strong>現有的 2 本暢銷書、35 年教學心法與評判經驗</strong>，透過現代化單頁門面與輕量短視頻「重新梳理、穩定曝光、溫柔承接」。
+      </div>
+
+      <div class="stages-stack">
+        <div class="bezel-outer">
+          <div class="bezel-inner stage-card">
+            <div class="stage-header">
+              <span class="stage-pill">階段一 · 第 1–2 週</span>
+              <h3>門面煥新，先補好「線上招生承接桶」</h3>
+            </div>
+            <ul class="stage-list">
+              <li><strong>統一全網品牌識別：</strong>鎖定同一稱呼（建議：「陳美心老師｜Ms Annie Chan 英語」），副標直擊家長關注點——「35 年拔萃朗誦冠軍導師｜讓孩子從不敢開口到自信演說」。</li>
+              <li><strong>升級典雅教育視覺與專業形象：</strong>以溫潤書香風格取代過時海報模板，讓第一視覺印象與 35 年名師履歷相稱（可參考隨附之全新示範網站預覽）。</li>
+              <li><strong>3 秒直達 WhatsApp 查詢：</strong>所有課程與評估按鈕均設一鍵跳轉 1 對 1 WhatsApp，並自動帶出年級與查詢意願，大幅降低手機端家長的溝通摩擦。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bezel-outer">
+          <div class="bezel-inner stage-card">
+            <div class="stage-header">
+              <span class="stage-pill">階段二 · 第 2–4 週</span>
+              <h3>清晰分層課程架構，兼顧初心與可持續發展</h3>
+            </div>
+            <ul class="stage-list">
+              <li><strong>引流體驗層（零壓力建立信任）：</strong>推出<strong>「免費 1 分鐘英語發音／朗誦語音點評」</strong>——家長透過 WhatsApp 傳送孩子 30 秒英文朗讀錄音，由陳老師語音回覆 3 點具體建議，配搭免費電子家長手卡（如《港童面試最常讀錯的 20 個英文字》）。</li>
+              <li><strong>核心王牌小班（口碑與穩定招生主力）：</strong>聚焦兩大剛需——<strong>《K2–P3 獨門拼音與自信開口小班》</strong>（講透 Phonics × IPA 如何擺脫死背）及<strong>《校際朗誦節／名校面試英語演說特訓班》</strong>（呈現評判與拔萃冠軍導師稀缺價值）。</li>
+              <li><strong>深入陪伴延伸（1 對 1 ＋ 機構合作）：</strong>提供賽前／面試前 1 對 1 精修指導；同時整理過往逾 20 間合作機構實績為 1 頁 B2B 簡報，持續承接學校、教會及社福親子講座邀約。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bezel-outer">
+          <div class="bezel-inner stage-card">
+            <div class="stage-header">
+              <span class="stage-pill">階段三 · 第 1–3 個月</span>
+              <h3>短視頻矩陣 × 私域口碑，零廣告費放大知名度</h3>
+            </div>
+            <ul class="stage-list">
+              <li><strong>一次製作、多平台同步分發：</strong>每週穩定發佈 2 條（每月 8 條）30–60 秒豎屏粵語短片，同步覆蓋 <strong>YouTube Shorts、Instagram Reels、Facebook Reels 及小紅書</strong>（同時觸及香港本地中產家長與來港高才通家庭）。</li>
+              <li><strong>三大黃金內容比例：</strong><strong>50% 評判糾錯干貨</strong>（港童常見發音盲點與朗誦扣分位，極易獲收藏轉發）＋ <strong>30% 暢銷書實操貼士</strong>（把兩本著作直接拆成 50–100 集實用短片）＋ <strong>20% 溫情與自強生命故事</strong>（分享電台歲月與教學感悟，建立深厚觀眾緣）。</li>
+              <li><strong>WhatsApp 家長社群沉澱：</strong>將領取手卡或參與評估的家長溫柔沉澱於 WhatsApp 廣播／群組，逢開學前、朗誦節報名季及暑假前開班通知，配合舊生推薦新生互享心意禮遇啟動口碑裂變。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: DISCUSSION POINTS -->
+    <section class="section">
+      <div class="bezel-outer">
+        <div class="bezel-inner focus-card">
+          <div class="section-head" style="margin-bottom: 12px;">
+            <span class="section-num">Section 04 / Next Conversation</span>
+            <h2>會面交流焦點：一起找到最舒服、最可持續的起步節奏</h2>
+          </div>
+
+          <div class="focus-grid">
+            <div class="focus-item">
+              <span class="focus-num">01</span>
+              <h4>教學初心與主推方向</h4>
+              <p>未來 3–6 個月，陳老師最希望把心力放在哪一類學生或課程？（如 K2–P3 拼音、朗誦／面試特訓、或學校／機構講座？）</p>
+            </div>
+            <div class="focus-item">
+              <span class="focus-num">02</span>
+              <h4>門面與曝光優先次序</h4>
+              <p>傾向先花 1–2 週將官網門面與海報煥新止血，還是同步啟動「每月穩定短視頻＋多平台自動發佈」逐步放大知名度？</p>
+            </div>
+            <div class="focus-item">
+              <span class="focus-num">03</span>
+              <h4>最輕鬆省力的配合方式</h4>
+              <p>老師每週較方便以哪種方式分享素材？（例如輕鬆錄製 10–15 分鐘語音或直接引用兩本暢銷書重點，由系統高效轉化為成片。）</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Web-Only Jump Banner to Demo Website -->
+    <div class="web-demo-cta">
+      <div>
+        <h3>已同步製作：陳美心老師全新名師級示範官網</h3>
+        <p>點按右側按鈕，即可直接預覽為陳老師度身設計的書香典雅版招生頁與一鍵 WhatsApp 預約體驗。</p>
+      </div>
+      <a href="./" class="btn-brass">
+        立即預覽全新示範官網
+        <span class="btn-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <div class="brief-footer">
+      本簡報僅供陳美心老師（Ms Annie Chan English）會面交流與品牌規劃參考使用
+    </div>
+
+  </main>
+</body>
+</html>
